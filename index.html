@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <!-- stickytop does not move it whne page is scrolled -->
+     <!-- navabrdark is anti if its dark makes text white and vice versa -->
+
+
+<!-- Anouncement section -->
+     <div class="alert alert-dismissible rounded-0 mb-0 border-0 text-white text-center py-2 small fw-semibold"
+     style="background:linear-gradient(90deg, #00557A, #A83B91,#EA7F00);">
+      🎉 Eid Sale Starts! Get free delivery on shopping above Rs.2000 &nbsp;|&nbsp; Code:
+      <span class="badge bg-warning text-dark">SHOP10</span>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert"></button>
+    </div>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4"href="#">🛍️ ShopEasy</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainMenu" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Project 3.html">Home</a></li>
+
+
+
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Categories</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">👕Clothes</a></li>
+                            <li><a class="dropdown-item" href="#">👟 Shoes</a></li>
+                             <li><a class="dropdown-item" href="#">📱 Electronics</a></li>
+                             <li><hr class="dropdown-divider"></li>
+                             <li><a class="dropdown-item" href="#">All Products</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"href="#">Deals</a>
+                    </li>
+                      <li class="nav-item">
+                        <a class="nav-link"href="#">Contact</a>
+                    </li>
+                </ul>
+
+
+                <form class="d-flex my-2 my-lg-0 mx-lg-3" role="search">
+                    <input class="form-control me-2 " type="search" placeholder="Search Products...">
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+
+                <div class="d-flex gap-2">
+                    <a href="#" class="btn btn-outline-light">Login</a>
+        <!-- 👉 CHANGE 1: Cart button ko panel se joda (data-bs-toggle aur data-bs-target) -->
+        <a href="#" class="btn btn-warning fw-semibold" data-bs-toggle="offcanvas" data-bs-target="#cartPanel">
+          🛒 Cart <span class="badge bg-danger" id="cart-count">0</span>
+        </a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+
+
+    <!-- ==================== STEP 2A: HERO BANNER ==================== -->
+   <header class="bg-success bg-gradient  text-white py-5 ">
+    <div class="container">
+      <div class=" row align-items-center g-4">
+
+        <div class="col-12 col-lg-6 text-center text-lg-start">
+        <span class="badge bg-warning text-dark fs-6 mb-3">🔥 50% Off</span>
+        <h1 class="display-4 fw-bold">Your Favorite Shopping, Just One Click Away</h1>
+        <p class="lead mb-4">Clothes, Shoes and Electronics at the Best Prices, Delivered Right to Your Doorstep. </p>
+
+        <div class=" d-flex gap-2 justify-content-lg-start">
+          <a class="btn btn-warning  btn-lg fw-semibold px-4">Shop Now</a>
+            <a class="btn btn-outline-light btn-lg">View Deals</a>
+        </div>
+
+         <div class="row text-center text-lg-start g-3 mt-4">
+        <div class="col-4">
+            <div class="fw-bold fs-4">10K+</div>
+            <div class="small">Customers</div>
+        </div>
+
+            <div class="col-4">
+                <div class="fw-bold fs-4">500+</div>
+                <div class="small">Products</div>
+            </div>
+
+            <div class="col-4">
+                <div class="fs-4 fw-bold">4.8 ⭐</div>
+                <div class="small">Rating</div>
+            </div>
+         </div>
+        </div>
+
+       
+
+        <div class="col-12 col-lg-6 text-center">
+          <div class="bg-white bg-opacity-50 rounded-4 p-5 shadow">
+            <div class="display-1 ">🛍️ 👟 📱</div>
+            <p class="mb-0 mt-3 fw-semibold">The New Collection Has Arrived</p>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+</header>
+<!-- ==================== STEP 2B: CATEGORIES ==================== -->
+<section class="container my-5 py-3">
+    <h2 class="fw-bold text-center mb-1">View According to Category</h2>
+    <p class="text-center text-secondary mb-4">Choose your favourite category</p>
+
+
+    <div class="row g-3 g-md-4 text-center">
+
+
+        <div class="col-6 col-md-3">
+            <div class=" card border-0 shadow h-100">
+            <div class="card-body py-4">
+            <div class="display-5 mb-2">👕</div>
+            <h6 class="fw-semibold mb-0">Clothes</h6>
+            </div>
+            </div>
+           </div>
+
+           <div class="col-6 col-md-3">
+            <div class="card border-0 shadow h-100">
+            <div class="card-body py-4">
+            <div class="display-5 mb-2">👟</div>
+            <h6 class="fw-semibold mb-0">Shoes</h6>
+            </div>
+            </div>
+           </div>
+
+           <div class="col-6 col-md-3">
+            <div class="card border-0 shadow h-100">
+            <div class=" card-body py-4">
+            <div class="display-5 mb-2">📱</div>
+            <h6 class="fw-semibold mb-0">Electronics</h6>
+            </div>
+            </div>
+           </div>
+
+           <div class="col-6 col-md-3">
+            <div class="card border-0 shadow h-100">
+            <div class="card-body py-4">
+            <div class="display-5 mb-2">⌚</div>
+            <h6 class="fw-semibold mb-0">Watches</h6>
+            </div>
+            </div>
+           </div>
+
+    </div>
+</section>
+<!-- ==================== FEATURED PRODUCTS ==================== -->
+<section class="container my-5 py-3">
+    <div class="d-flex justify-content-between align-items-end mb-4">
+        <div>
+            <h2 class="fw-bold mb-0">Featured Products</h2>
+            <p class="text-secondary mb-0">Our Favourite Products</p>
+        </div>
+    </div>
+
+    <div class="row g-3 g-md-4">
+
+        <!-- Product 1 -->
+        <div class="col-6 col-md-4">
+            <div class=" card border-0 shadow h-100">
+                <div class="bg-light d-flex justify-content-center align-items-center display-1 rounded-top " style="height: 180px;">👕</div>
+                <div class="card-body">
+                    <span class="badge bg-danger mb-2">Sale</span>
+                    <h6 class="card-title fw-semibold">Cotton T-Shirt</h6>
+                    <div class="text-warning small mb-1">★★★★☆</div>
+                    <p class="mb-0">
+                        <span class="fw-bold text-success fs-5">Rs. 1,200</span>
+                        <small class="text-decoration-line-through text-secondary">Rs. 1,500</small>
+                    </p>
+                </div>
+                <div class="card-footer border-0 pb-3">
+                    <button class="btn btn-success w-100 rounded-pill add-btn" data-name="Cotton T-Shirt" data-price="1200">🛒Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Product-2 -->
+             <div class="col-6 col-md-4">
+            <div class=" card border-0 shadow h-100">
+                <div class="bg-light d-flex justify-content-center align-items-center display-1 rounded-top " style="height: 180px;">👟</div>
+                <div class="card-body">
+                    <span class="badge bg-danger mb-2">Sale</span>
+                    <h6 class="card-title fw-semibold">Shoes</h6>
+                    <div class="text-warning small mb-1">★★★★★</div>
+                    <p class="mb-0">
+                        <span class="fw-bold text-success fs-5">Rs. 3,500</span>
+                        <small class="text-decoration-line-through text-secondary">Rs. 4,500</small>
+                    </p>
+                </div>
+                <div class="card-footer border-0 pb-3">
+                    <button class="btn btn-success w-100 rounded-pill add-btn" data-name="Shoes" data-price="3500">🛒Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product-3 -->
+             <div class="col-6 col-md-4">
+            <div class=" card border-0 shadow h-100">
+                <div class="bg-light d-flex justify-content-center align-items-center display-1 rounded-top " style="height: 180px;">📱</div>
+                <div class="card-body">
+                    <span class="badge bg-success mb-2">New</span>
+                    <h6 class="card-title fw-semibold">Smart Phone</h6>
+                    <div class="text-warning small mb-1">★★★★☆</div>
+                    <p class="mb-0">
+                        <span class="fw-bold text-success fs-5">Rs. 45,000</span>
+                        
+                    </p>
+                </div>
+                <div class="card-footer border-0 pb-3">
+                    <button class="btn btn-success w-100 rounded-pill add-btn" data-name="Smart Phone" data-price="45000">🛒Add to Cart</button>
+                </div>
+            </div>
+        </div>
+<!-- Product-4 -->
+
+             <div class="col-6 col-md-4">
+            <div class=" card border-0 shadow h-100">
+                <div class="bg-light d-flex justify-content-center align-items-center display-1 rounded-top " style="height: 180px;">⌚</div>
+                <div class="card-body">
+                    <span class="badge bg-warning text-dark mb-2">Hot</span>
+                    <h6 class="card-title fw-semibold">Smart Watch</h6>
+                    <div class="text-warning small mb-1">★★★★☆</div>
+                    <p class="mb-0">
+                        <span class="fw-bold text-success fs-5">Rs. 6,500</span>
+                        <small class="text-decoration-line-through text-secondary">Rs. 8,000</small>
+                    </p>
+                </div>
+                <div class="card-footer border-0 pb-3">
+                    <button class="btn btn-success w-100 rounded-pill add-btn" data-name="Smart Watch" data-price="6500">🛒Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product-5 -->
+             <div class="col-6 col-md-4">
+            <div class=" card border-0 shadow h-100">
+                <div class="bg-light d-flex justify-content-center align-items-center display-1 rounded-top " style="height: 180px;">🎧</div>
+                <div class="card-body">
+                    <span class="badge bg-warning text-dark mb-2">Hot</span>
+                    <h6 class="card-title fw-semibold">Headphones</h6>
+                    <div class="text-warning small mb-1">★★★★★</div>
+                    <p class="mb-0">
+                        <span class="fw-bold text-success fs-5">Rs. 2,800</span>
+                           <small class="text-decoration-line-through text-secondary">Rs. 3,500</small>
+                        
+                    </p>
+                </div>
+                <div class="card-footer border-0 pb-3">
+                    <button class="btn btn-success w-100 rounded-pill add-btn" data-name="Headphones" data-price="2800">🛒Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product-6 -->
+
+              <div class="col-6 col-md-4">
+            <div class=" card border-0 shadow h-100">
+                <div class="bg-light d-flex justify-content-center align-items-center display-1 rounded-top " style="height: 180px;">👜</div>
+                <div class="card-body">
+                    <span class="badge bg-success mb-2">New</span>
+                    <h6 class="card-title fw-semibold">Hand Bag</h6>
+                    <div class="text-warning small mb-1">★★★★★</div>
+                    <p class="mb-0">
+                        <span class="fw-bold text-success fs-5">Rs. 3,000</span>
+                          
+                        
+                    </p>
+                </div>
+                <div class="card-footer border-0 pb-3">
+                    <button class="btn btn-success w-100 rounded-pill add-btn" data-name="Hand Bag" data-price="3000">🛒Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== DEAL OF THE DAY ==================== -->
+<section id="deals" class="container my-5">
+    <div class=" rounded-4 text-white p-4 p-md-5 shadow " style="background: linear-gradient(135deg, #111827, #047857);">
+    <div class="row align-items-center">
+     <div class="col-12 col-md-7 text-center text-md-start">
+            <span class="badge bg-warning text-dark mb-3">⚡ Deal of the Day</span>
+            <h2 class="display-5 fw-bold">Rs.1,500 Discount on Smart Watch</h2>
+            <p class="lead">Special prices for today only. Hurry up, stocks are limited! </p>
+            <div class="mb-4">
+            <span class="display-6 fw-bold text-warning">Rs. 6,500</span>
+            <span class="text-decoration-line-through ms-2 text-white-50">Rs. 8,000</span>
+            </div>
+            <a href="#" class="btn btn-warning rounded-pill btn-lg px-4 fw-semibold">Buy Now →</a>
+            </div>
+            <div class="col-12 col-md-5 text-center">
+                <div class="bg-white bg-opacity-10 rounded-circle d-inline-flex justify-content-center align-items-center " style="width:220px; height:220px; font-size:7rem;">⌚</div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== WHY CHOOSE US ==================== -->
+<section class="bg-white py-5">
+<div class="container">
+<div class="row g-4 text-center">
+    <div class="col-6 col-md-3">
+        <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center fs-2 mx-auto mb-3" style="width: 72px; height: 72px;">🚚</div>
+         <h6 class="fw-bold mb-1">Free Delivery </h6>
+         <p class="text-secondary small mb-0">On orders above Rs.2,000  </p>
+    </div>
+     <div class="col-6 col-md-3">
+        <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center fs-2 mx-auto mb-3" style="width: 72px; height: 72px;">🔄</div>
+         <h6 class="fw-bold mb-1">Easy Return</h6>
+         <p class="text-secondary small mb-0">7 days easy return </p>
+    </div>
+     <div class="col-6 col-md-3">
+        <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center fs-2 mx-auto mb-3" style="width: 72px; height: 72px;">🔒</div>
+         <h6 class="fw-bold mb-1">Secure Payment</h6>
+         <p class="text-secondary small mb-0">Safe and secure payment methods  </p>
+    </div>
+     <div class="col-6 col-md-3">
+        <div class="bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center fs-2 mx-auto mb-3" style="width: 72px; height: 72px;">💬</div>
+         <h6 class="fw-bold mb-1">24/7 Support</h6>
+         <p class="text-secondary small mb-0">We are available anytime</p>
+    </div>
+</div>
+</div>
+
+</section>
+
+<!-- ==================== TOP BRANDS ==================== -->
+ <section class="container my-5 py-3">
+    <h2 class="fw-bold text-center mb-4">Top Brands </h2>
+    <div class="row row-cols-3 row-cols-md-6 g-3 text-center">
+    <div class="col"><div class="bg-white rounded-3 shadow-sm py-3 fw-bold text-secondary">NIKE</div></div>
+      <div class="col"><div class="bg-white rounded-3 shadow-sm py-3 fw-bold text-secondary">APPLE</div></div>
+        <div class="col"><div class="bg-white rounded-3 shadow-sm py-3 fw-bold text-secondary">GUCCI</div></div>
+          <div class="col"><div class="bg-white rounded-3 shadow-sm py-3 fw-bold text-secondary">SHEIN</div></div>
+            <div class="col"><div class="bg-white rounded-3 shadow-sm py-3 fw-bold text-secondary">ADIDAS</div></div>
+              <div class="col"><div class="bg-white rounded-3 shadow-sm py-3 fw-bold text-secondary">SAMSUNG</div></div>
+    </div>
+ </section>
+ <!-- ==================== CUSTOMER REVIEWS ==================== -->
+<section class="container my-5 py-3">
+  <h2 class="fw-bold text-center mb-1">Customers Kya Kehte Hain</h2>
+  <p class="text-center text-secondary mb-4">10,000 se zyada khush customers</p>
+  <div class="row g-4">
+    <div class="col-12 col-md-4">
+      <div class="card border-0 shadow-sm h-100">
+        <div class="card-body p-4">
+          <div class="text-warning mb-2">★★★★★</div>
+          <p class="mb-4">"The shoes are really good, and the delivery arrived within two days. Thank you, ShopEasy!"</p>
+          <div class="d-flex align-items-center gap-3">
+            <div class="bg-success text-white rounded-circle d-flex justify-content-center align-items-center fw-bold" style="width:48px; height:48px;">F</div>
+            <div>
+              <div class="fw-semibold">Fatima Khan</div>
+              <div class="small text-secondary">Hyderabad • Verified Buyer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-4">
+      <div class="card border-0 shadow-sm h-100">
+        <div class="card-body p-4">
+          <div class="text-warning mb-2">★★★★★</div>
+          <p class="mb-4">"The quality of smartwatch is amazing at such affordable price. I will definitely buy it again."</p>
+          <div class="d-flex align-items-center gap-3">
+            <div class="bg-success text-white rounded-circle d-flex justify-content-center align-items-center fw-bold" style="width:48px; height:48px;">S</div>
+            <div>
+              <div class="fw-semibold">Saim Ahmed</div>
+              <div class="small text-secondary">Karachi • Verified Buyer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-4">
+      <div class="card border-0 shadow-sm h-100">
+        <div class="card-body p-4">
+          <div class="text-warning mb-2">★★★★☆</div>
+          <p class="mb-4">"Customer support responded immediately, and the return process was also very easy."</p>
+          <div class="d-flex align-items-center gap-3">
+            <div class="bg-success text-white rounded-circle d-flex justify-content-center align-items-center fw-bold" style="width:48px; height:48px;">A</div>
+            <div>
+              <div class="fw-semibold">Ayesha Ahmed</div>
+              <div class="small text-secondary">Lahore • Verified Buyer</div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- ==================== FAQ ==================== -->
+<section class="container my-5 py-3">
+  <h2 class="fw-bold text-center mb-4">Frequently Asked Questions</h2>
+  <div class="row justify-content-center">
+    <div class="col-12 col-lg-8">
+      <div class="accordion" id="faqList">
+      <div class="accordion-item border-0 shadow-sm mb-2">
+        <h2 class="accordion-header">
+          <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq0">How long does delivery usually take?</button>
+        </h2>
+        <!-- accordion is class to open that -->
+        <!-- toogle is used for button -->
+          <!-- collapse is used to open toggle -->
+
+        <div id="faq0" class="accordion-collapse collapse show" data-bs-parent="#faqList">
+          <div class="accordion-body text-secondary">Delivery takes 2 to 3 days in major cities and 4 to 5 days in other cities.</div>
+        </div>
+      </div>
+
+        <div class="accordion-item border-0 shadow-sm mb-2">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Is cash on delivery available?</button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse " data-bs-parent="#faqList">
+          <div class="accordion-body text-secondary">Yes, it is available.</div>
+        </div>
+      </div>
+
+        <div class="accordion-item border-0 shadow-sm mb-2">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Can I return it if I don't like it?</button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse " data-bs-parent="#faqList">
+          <div class="accordion-body text-secondary">Yes, you can return or exchange the product within 7 days.</div>
+        </div>
+      </div>
+
+        <div class="accordion-item border-0 shadow-sm mb-2">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">When will we get free delivery?</button>
+        </h2>
+        <div id="faq3" class="accordion-collapse collapse " data-bs-parent="#faqList">
+          <div class="accordion-body text-secondary">You can get free delivery on orders abover Rs.2,000.</div>
+        </div>
+      </div>
+      </div>
+      </div>
+      </div>
+    </section>
+
+<!-- ==================== NEWSLETTER ==================== -->
+    <section class="bg-warning py-5 text-center">
+  <div class="container">
+    <h3 class="fw-bold">📩Get 10% Discount</h3>
+    <p>Enter your email to be the first to receive the latest offers</p>
+    <div class="input-group mx-auto" style="max-width: 460px;">
+      <input type="email" class="form-control form-control-lg" placeholder="Enter your email">
+      <button class="btn btn-dark px-4">Subscribe</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==================== FOOTER ==================== -->
+<footer id="contact" class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-lg-4">
+        <h5 class="fw-bold ">🛍️ShopEasy</h5>
+        <p class="text-white-50">Best products, great prices, and home delivery. Your favorite online store."</p>
+        <div class="fs-4 d-flex gap-3"><span>📘</span><span>📸</span><span>🐦</span><span>▶️</span></div>
+      
+    </div>
+<div class="col-6 col-lg-2">
+  <h6 class="fw-bold">Quick Links</h6>
+  <ul class="list-unstyled">
+    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Home</a></li>
+     <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Categories</a></li>
+      <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Deals</a></li>
+       <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">About</a></li>
+  </ul>
+</div>
+
+<div class="col-6 col-lg-3">
+  <h6 class="fw-bold">Customer Service</h6>
+  <ul class="list-unstyled">
+    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Order Track</a></li>
+     <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Return Policy</a></li>
+      <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">FAQ</a></li>
+       <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Privacy Policy</a></li>
+  </ul>
+</div>
+
+<div class="col-12 col-lg-3">
+  <h6 class="fw-bold">Contact</h6>
+  <ul class="list-unstyled text-white-50">
+    <li class="mb-2"> 📍Hyderabad, Sindh</li>
+     <li class="mb-2">📞 +92 300 1234567</li>
+       <li class="mb-2">✉️ info@shopeasy.pk</li>
+
+  </ul>
+</div>
+  </div>
+
+  <div class="border-top border-secondary pt-3 mt-3 d-flex flex-column flex-md-row justify-content-between gap-2 text-white-50 small">
+      <span>© 2026 ShopEasy.All Rights Reserved.</span>
+      <span>💳 Card &nbsp; 💵 Cash on Delivery &nbsp; 📱 JazzCash &nbsp; 📱 Easypaisa</span>
+  </div>
+</div>
+</footer>
+
+<a href="https://wa.me/923001234567" target="_blank"
+class="btn btn-success rounded-circle position-fixed bottom-0 end-0 m-3 shadow d-flex justify-content-center align-items-center fs-4"
+style="width: 56px; height: 56px;">💬</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ==================== TOAST:Card main add hua ==================== -->
+<div class="toast-container position-fixed bottom-0 start-0 p-3 ">
+  <div id="cartToast" class="toast text-bg-success border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body  fw-semibold" id="toast-text"></div>
+     <button type="button " class="btn-close btn-close-white me-2 m-auto " data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+   </div>
+
+<!-- ==================== CART PANEL ==================== -->
+   <div class="offcanvas offcanvas-end" tab-index="-1" id="cartPanel" style="width: 420px; max-width: 100%;">
+    
+    <div class="offcanvas-header text-white" style="background: linear-gradient(135deg, #059669, #0d9488, #0891b2);">
+      <div>
+        <h5 class="offcanvas-title fw-bold mb-0">My Shopping Cart</h5>
+        <small class="text-white-50">Your favourite things</small>
+      </div>
+      <button type="button" class="btn-close btn-close-white " data-bs-dismiss="offcanvas"></button>
+    </div>
+
+     <div class="offcanvas-body" id="cartItems" style="background:#f0fdf4;"></div>
+     
+     <div class="p-3 text-white" style="background: linear-gradient(135deg, #111827, #065f46);">
+      <div class="d-flex justify-content-between align-item-center mb-2">
+        <span class="text-white-50">All Items</span>
+        <span class="badge bg-warning text-dark fs-6" id="totalItems">0</span>
+      </div>
+
+      <!-- input: Allows the customer to enter a discount code.
+id="discountCode": Identifies the input field so JavaScript can read its value.
+placeholder: Displays example text SHOP10.
+onclick="applyDiscount()": When the customer clicks Apply, the applyDiscount() function runs.
+discountMsg: Displays a message telling the customer whether the code is valid or invalid. -->
+   <div class="input-group mb-1">
+    <input type="text" id="discountCode" class="form-control" placeholder="Enter Discount Code, like SHOP10">
+    <button class="btn btn-warning fw-bold" type="button" onclick="applyDiscount()">Apply</button>
+   </div>
+   <small id="discountMsg" class="text-warning d-block mb-2"></small>
+   <div class=" justify-content-between align-item-center mb-2" id="discountRow" style="display:none;">
+    <span class="text-white-50">Discount(10%)</span>
+    <span class="fw-bold text-success" id="discountAmount">- Rs. 0</span>
+   </div>
+
+  <div class="d-flex justify-content-between align-items-center border-top border-secondary pt-3 mb-3">
+    <span class="fs-5">Total</span>
+     <span class="fs-3 fw-bold text-warning" id="cartTotal">Rs. 0</span>
+  </div>
+  <button class="btn btn-warning btn-lg w-100 fw-bold rounded-pill mb-2">Checkout→</button>
+  <button class="btn btn-outline-light w-100 rounded-pill" data-bs-dismiss="offcanvas">Continue Shopping</button>
+     </div>
+   </div>
+
+
+   <script>
+      // ---------- 1. DABBE (yaad rakhne ke liye) ----------
+    var cart = []; // har item: { name, price, qty, emoji }
+    
+     var discount=0;// CHANGE 2: discount yaad rakhne ke liye naya dabba - 0 = koi discount nahi, 0.10 = 10% discount 
+
+
+    var cartCount = document.getElementById("cart-count");
+    var cartItems = document.getElementById("cartItems");
+    var totalItems = document.getElementById("totalItems");
+    var cartTotal = document.getElementById("cartTotal");
+    var buttons = document.querySelectorAll(".add-btn");
+
+// Rang: har item ko alag rang milta hai (hara, peela, neela, gulabi, jamni)
+    var strongColors= ["#10b981", "#f59e0b", "#3b82f6", "#ec4899", "#8b5cf6"];
+    var softColors= ["#d1fae5", "#fef3c7", "#dbeafe", "#fce7f3", "#ede9fe"];
+ // + aur - buttons ka size (gol 30px)
+    var circle='style="width:30px; height:30px; padding:0;"';
+
+  // ---------- 2. ADD TO CART par click ----------
+    buttons.forEach(function(btn){
+      btn.addEventListener("click",function(){
+        // convert into text btndataset
+        var name= btn.dataset.name;
+        var price= Number(btn.dataset.price);
+        var emoji = btn.closest(".card").querySelector(".display-1").textContent;
+
+        var found = cart.find(function(item){
+          return item.name === name;
+        });
+
+        if(found){
+          found.qty = found.qty + 1;
+        }
+        else{
+          cart.push({name:name,price:price,qty:1,emoji:emoji});
+        }
+        showCart();
+      });
+    });
+  // ---------- 3. + , - aur DELETE ----------
+    function plus(i){
+      cart[i].qty = cart[i].qty + 1;
+      showCart();
+    }
+// splice remove one by one
+    function minus(i){
+      cart[i].qty = cart[i].qty - 1;
+      if(cart[i].qty === 0){
+        cart.splice(i,1);
+      }
+      showCart();
+    }
+
+    function removeItem(i){
+      cart.splice(i,1);
+      showCart();
+    }
+
+//     - getElementById() finds the discount input field.
+// - .value gets the code entered by the customer.
+// - .trim() removes unnecessary spaces.
+// - .toUpperCase() converts letters into capital letters.
+// For example, shop10 becomes SHOP10.
+   function applyDiscount(){
+    var code = document.getElementById("discountCode").value.trim().toUpperCase();
+    var msg = document.getElementById("discountMsg");
+
+    if(code === "SHOP10"){
+      discount=0.10;
+      msg.textContent="10% discount applied."
+    }
+    else if(code === ""){
+      msg.textContent="First enter code";
+    }
+    else{
+      discount=0;
+      msg.textContent="Wrong code.Correct code is SHOP10";
+    }
+    showCart();
+   }
+    
+  // ---------- 4. PANEL BANANA ----------
+  function showCart(){
+    var html = "";
+    var count = 0;
+    var total = 0;
+
+// the above variable html is called
+
+// When cart is empty this will be applied
+    if (cart.length===0){
+      html='<div class="text-center py-5">';
+    // the above html made  andthis bootsrap is added
+      html=html+'<div style="font-size:5rem;">🛒</div>';
+      html=html+'<h5 class="fw-bold mt-3">Cart is empty</h5>';
+      html=html+'<p class="text-secondary">If you like any item, click Add to Cart😊</p>';
+      html=html+'<button class="btn btn-success rounded-pill px-4 " data-bs-dismiss="offcanvas">Start Shopping</button>';
+      html=html+'</div>'; 
+    }
+
+    for(var i=0; i < cart.length;i++){
+      var item = cart[i];
+      var lineTotal = item.price * item.qty;
+      var strong = strongColors[i % 5];
+      var soft = softColors[i % 5];
+
+      count = count + item.qty;
+      total = total + lineTotal;
+
+
+      // Card: bayen taraf rangeen patti
+        html = html+'<div class="card shadow-sm mb-3 rounded-4" style="border-left:6px solid '+strong+';"><div class="card-body">';
+
+         // Upar: emoji, naam aur qeemat, delete
+        html = html + '<div class="d-flex align-items-center gap-3">';
+           // the div with image of item
+        html = html + '<div class="rounded-4 d-flex justify-content-center align-items-center fs-2" style="width:58px;height:58px;background:'+soft+';">'+ item.emoji+'</div>';
+            // for name of item
+        html = html + '<div class="flex-grow-1"><div class="fw-bold">'+ item.name +'</div>';
+        // to local string convert numbet in text
+      // for price written as a text
+        html = html + '<span class="badge rounded-pill text-dark" style="background:'+soft+';">Rs. '+ item.price.toLocaleString() +' each</span></div>';
+        html = html + '<button class="btn btn-light text-danger rounded-circle" ' + circle +' onclick="removeItem(' + i +')">🗑️</button>';
+        html = html + '</div>';
+    
+
+    html = html + '<div class="d-flex justify-content-between align-item-center mt-3">';
+    html = html + '<div class="d-flex align-items-center gap-2 bg-light rounded-pill p-1 ">';
+    html = html + '<button class="btn btn-danger rounded-circle fw-bold" '+ circle +' onclick="minus(' + i + ')">−</button>';
+    html = html + '<span class="fw-bold px-2 fs-5">' + item.qty + '</span>';
+    html = html + '<button class="btn btn-success rounded-circle fw-bold" '+ circle +' onclick="plus(' + i + ')">+</button>';
+    html = html + '</div>';
+    html = html + '<span class="fs-5 fw-bold" style="color:'+ strong + ';">Rs. '+ lineTotal.toLocaleString() +'</span>';
+    html = html + '</div>';
+    html = html + '</div></div>';
+    }
+
+   if(cart.length===0){
+    discount=0;
+    document.getElementById("discountCode").value="";
+    document.getElementById("discountMsg").textContent="";
+   }
+   
+// 5000 \times 0.10 = 500
+// Discount amount = Rs. 500.
+// Math.round() rounds the result to the nearest whole number.
+   var discountAmount = Math.round(total*discount);
+   var finalTotal = total- discountAmount;
+// Word / Symbol	Explanation
+// document	Represents the complete HTML webpage.
+// .	Accesses a property or method of an object.
+// getElementById	Finds an HTML element using its ID.
+// ("discountRow")	Finds the HTML element whose ID is discountRow.
+// .style	Accesses the CSS styling of that element.
+// .display	Controls whether the element is visible or hidden.
+// =	Assigns a value.
+// discountAmount	Stores the calculated discount amount.
+// >	Means greater than.
+// 0	Checks whether the discount is greater than zero.
+// ?	Starts the condition for choosing a value (ternary operator).
+// "flex"	Displays the discount row.
+// :	Separates the true and false results.
+// "none"	Hides the discount row
+   document.getElementById("discountRow").style.display = discountAmount > 0 ? "flex": "none";
+//    Word / Symbol	Explanation
+// document	Represents the HTML webpage.
+// .	Accesses a property or method.
+// getElementById	Finds an HTML element by its ID.
+// ("discountAmount")	Finds the element with ID discountAmount.
+// .textContent	Changes the text displayed inside that HTML element.
+// =	Assigns a value.
+// "- Rs. "	Displays the text - Rs. before the amount.
+// +	Joins two values together (concatenation here).
+// discountAmount	Contains the calculated discount.
+// .toLocaleString()	Formats the number with thousands separators.
+// ;	Ends the JavaScript statement.
+   document.getElementById("discountAmount").textContent = "-Rs." + discountAmount.toLocaleString();
+
+    
+    cartItems.innerHTML = html;
+    cartCount.textContent = count;
+    totalItems.textContent = count;
+    cartTotal.textContent = "Rs. " + finalTotal.toLocaleString(); 
+  }
+  showCart();
+    </script>
+ 
+
+    
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+jexon sir amir authobhan
+
+ask school that you dont have website to amke website for them
+
+fintd work on facebook
